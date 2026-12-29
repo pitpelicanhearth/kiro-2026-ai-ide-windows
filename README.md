@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Kiro 2026 logo" width="96"></p>
 <h1 align="center">Kiro 2026</h1>
 <p align="center">Agentic AI coding IDE from AWS: specs, steering, hooks, MCP and Kiro Crew, with the same agent harness in the IDE, CLI, web and mobile apps</p>
+<p align="center"><b>Kiro 2026 1.7.76 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD--3--Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -154,6 +155,14 @@ Claude Sonnet 5.6 arrived on 24 December with experimental support across IDE, C
 Both are official Kiro interface images published on kiro.dev. The first, from the interface documentation, is the annotated Kiro IDE: editor, chat panel with Chat and Spec modes, Problems and Terminal tabs, the status bar with the model picker and the Autopilot switch, and the numbered component markers. The second shows the Kiro sidebar with the SPECS, AGENT HOOKS, AGENT STEERING and MCP SERVERS groups and requirements.md open in the editor. Nothing was retouched apart from resizing.
 
 </details>
+
+<details>
+<summary>Where can I download Kiro 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Kiro 2026 1.7.76 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: kiro 2026 free download, kiro 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 

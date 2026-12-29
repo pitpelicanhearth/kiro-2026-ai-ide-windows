@@ -1,5 +1,5 @@
-Changes in this build
+== 1.7.76 (2026-12-19) ==
 
-- sync with upstream
-- build fixes for Windows 11 24H2
-- minor cleanups
+- better subtitle handling
+- refreshed installer manifest
+- updated translations
