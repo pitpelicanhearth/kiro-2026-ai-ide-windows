@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_kiro-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_kiro-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Kiro is an agentic coding tool built by Amazon Web Services. The repository you are reading documents the Windows edition of the desktop IDE, version 1.7.76, released on 22 December 2026, with the CLI at 3.14.0 and Kiro Crew at 0.17.0 from the same month. Kiro is not an autocomplete plugin: you describe an intent, and the agent plans, edits files, runs commands, checks its own work and comes back with a result. The same agent harness powers the IDE, the CLI, the web app, the mobile app and Crew, so steering rules, custom agents, skills and MCP servers travel with the project instead of living inside one app.
@@ -27,7 +27,7 @@ Pricing follows the usual cloud-agent model. The Free tier gives 50 credits a mo
 ![Kiro IDE sidebar showing the SPECS, AGENT HOOKS, AGENT STEERING and MCP SERVERS groups with a requirements.md spec file open in the editor](screenshots/kiro-2026-6.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_kiro-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_kiro-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -169,7 +169,7 @@ Use the download button on this page — it opens the Kiro 2026 1.7.76 offline i
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_kiro-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_kiro-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
