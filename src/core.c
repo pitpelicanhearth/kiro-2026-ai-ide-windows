@@ -27,4 +27,4 @@ int core_run(struct core_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 2406 */
+/* build 7679 */

@@ -1,11 +1,8 @@
-#ifndef PL_ENTRY_H_EC81266F
-#define PL_ENTRY_H_EC81266F
+#ifndef PL_ENTRY_H
+#define PL_ENTRY_H
 
 #include <stdint.h>
 #include <stddef.h>
-
-#define PL_BUILD "kiro-2026-fb7bd9a4"
-#define PL_VER "1.7.76"
 
 struct pl_module;
 

@@ -1,6 +1,0 @@
-Name: %{name}
-Version: %{version}
-Release: 1
-
-%description
-Build helpers.

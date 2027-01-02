@@ -1,8 +1,7 @@
-Build notes for Kiro 2026.
+Build steps
+===========
 
-  1. ./autogen.sh  (or meson setup build)
-  2. ./configure --disable-silent-rules  (or meson compile -C build)
-  3. make -j4  (or ninja -C build)
-
-Toolchain: MSVC 2022 / GCC 14 on Windows 11. See doc/build.md for flags.
-Checksum note: build kiro-2026-d32fb052.
+1. fetch submodules if any
+2. run ./bootstrap
+3. ./configure --prefix=/usr
+4. make
